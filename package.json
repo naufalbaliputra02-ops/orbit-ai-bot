@@ -1,0 +1,16 @@
+{
+  "name": "orbit-ai-bot",
+  "version": "1.0.0",
+  "description": "Orbit AI Airdrop Automation — auto-referral & task completion bot",
+  "main": "auto-ref.js",
+  "scripts": {
+    "ref": "node auto-ref.js"
+  },
+  "keywords": ["orbit-ai", "airdrop", "auto-referral", "web3"],
+  "author": "Mama Natasya",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "viem": "^2.27.0"
+  }
+}
